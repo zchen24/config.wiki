@@ -6,8 +6,14 @@ Basic Git tutorial.
   * Backup + Collaboration 
   * https://trac.lcsr.jhu.edu/cisst/timeline
 * Install Git
+  * Command line 
 ```
 sudo apt-get install git 
+```
+  * synaptic 
+```
+sudo apt-get install synaptic
+gksudo synaptic 
 ```
 * GitLab
   * https://git.lcsr.jhu.edu
@@ -30,20 +36,42 @@ git push -u origin master
 ```
 * Generate & add SSH keys
   * https://help.github.com/articles/generating-ssh-keys
+  * https://git.lcsr.jhu.edu/help/ssh
+  * Profile setting ==> SSH Keys ==> Add SSH Key 
+```
+# 1 check existing .ssh key
+cd ~/.ssh
+ls
+# 2 generate a new ssh key 
+ssh-keygen -t rsa -C "your_email@example.com"
+# 3 add you ssh key to gitlab
+cat ~/.ssh/id_rsa.pub
+```
+
+# basic workflow 
+* Add file 
+* change file 
+* diff 
+* commit 
+* push to origin 
+
 
 # Submission 
 * Tag your repository 
    * http://git-scm.com/book/en/Git-Basics-Tagging
 
 # Others
+* 
 * Wiki + Markdown 
-  * 
-
-
-
-
-
-
+* .gitignore file 
+   * https://github.com/zchen24/config/blob/master/git/gitignore/cpp.gitignore
+* GUI tools
+  * gitk 
+  * rabbitvcs
+  * qtcreator: IDE with version control tools integrated 
+* Diff tools
+  * meld 
+  * ```sudo apt-get install meld```
 
 
 # Reference
