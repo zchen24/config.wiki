@@ -1,1 +1,2 @@
-Welcome to the config wiki!
+[Git Tutorial](Git-Tutorial)
+
