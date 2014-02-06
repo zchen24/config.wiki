@@ -47,14 +47,23 @@ ssh-keygen -t rsa -C "your_email@example.com"
 # 3 add you ssh key to gitlab
 cat ~/.ssh/id_rsa.pub
 ```
-
+* add project member 
+  * settings --> new project member 
 # basic workflow
-* README 
-* Add file 
-* change file 
+* README: some meta info + documentation
+* Add file: create a file  ```git add newfile.py```
+```
+#!/usr/bin/env python
+print "hello world"
+```
+* change file: 
 * diff 
-* commit 
-* push to origin
+  * ```git diff```
+  * gitk 
+* commit  
+  * ```git ci -m "comment to this commit"```
+  * ```git ci -am "comment to this comment"```
+* push to origin 
 * pull = fetch + merge
 * branch 
 
