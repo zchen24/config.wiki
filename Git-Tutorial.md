@@ -48,13 +48,15 @@ ssh-keygen -t rsa -C "your_email@example.com"
 cat ~/.ssh/id_rsa.pub
 ```
 
-# basic workflow 
+# basic workflow
+* README 
 * Add file 
 * change file 
 * diff 
 * commit 
-* push to origin 
-
+* push to origin
+* pull = fetch + merge
+* branch 
 
 # Submission 
 * Tag your repository 
