@@ -11,7 +11,16 @@
 #### Other Apps
 * QQ: http://im.qq.com/
 * Pinyin: http://pinyin.sogou.com/mac/
+* Xiami: http://www.xiami.com/apps/mac
 
+```sh
+Play:  Shift + Cmd + Space
+Prev:  Shift + Cmd + P
+Next:  Shift + Cmd + N 
+Mark:  Shift + Cmd + M 
+
+Note: Conflit with create new folder
+```
 
 #### Dual Boot
 * refind
