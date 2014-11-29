@@ -7,6 +7,7 @@
 * Emacs: http://emacsformacosx.com/  
 * Brew: http://brew.sh/  
 * Tex: https://tug.org/mactex/
+* iTerm2: http://iterm2.com/
 
 #### Other Apps
 * QQ: http://im.qq.com/
@@ -22,10 +23,14 @@ Mark:  Shift + Cmd + M
 Note: Conflit with create new folder
 ```
 
-**Terminal**  
-Set Alt Key in Terminal   
-http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/
+**iTerm2**  
+* option as meta key: 
+  * profiles -- keys -- use option as esc+
 
+```sh 
+Split Vertically      Cmd + D
+Split Horizontally    Cmd + Shift + D 
+```
 
 #### Dual Boot
 * refind
