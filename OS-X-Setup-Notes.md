@@ -22,6 +22,11 @@ Mark:  Shift + Cmd + M
 Note: Conflit with create new folder
 ```
 
+**Terminal**  
+Set Alt Key in Terminal   
+http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/
+
+
 #### Dual Boot
 * refind
 * ubuntu: burn a CD 
