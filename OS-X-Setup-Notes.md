@@ -26,6 +26,8 @@ Note: Conflit with create new folder
 **iTerm2**  
 * option as meta key: 
   * profiles -- keys -- use option as esc+
+* tab completion
+  * http://justamemo.com/2009/02/09/bash-completion-along-with-svn-and-git-tab-completion/
 
 ```sh 
 Split Vertically      Cmd + D
