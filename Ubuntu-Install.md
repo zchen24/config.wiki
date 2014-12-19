@@ -1,11 +1,26 @@
 ### Basic
 ```sh
-sudo apt-get install qtcreator emacs23 gnome-do libraw1394-dev git subversion terminator
+sudo apt-get install qtcreator gnome-do libraw1394-dev 
+sudo apt-get install git subversion terminator ipython
+
+# emacs related 
+sudo apt-get install emacs 
+sudo apt-get install python-mode python-ropemacs 
 ```
 
 
 ### Advanced
 
+
+### Emacs
+
+**Install Emacs 24 on Ubuntu 12.04**  
+```sh
+sudo add-apt-repository ppa:cassou/emacs
+sudo apt-get update
+sudo apt-get install emacs24 emacs24-el emacs24-common-non-dfsg
+```
+http://askubuntu.com/questions/149562/how-to-upgrade-to-emacs-24-1
 
 ### Driver
 **RTL8188CUS**  
