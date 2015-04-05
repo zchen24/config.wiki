@@ -63,3 +63,15 @@ https://wiki.archlinux.org/index.php/Dynamic_Kernel_Module_Support
   * http://www.unixmen.com/change-plank-dock-position-elementary-os-luna/   
 
 
+## Xubuntu 14.04 
+
+
+```sh 
+# touchpad indicator 
+sudo add-apt-repository ppa:atareao/atareao 
+sudo apt-get update
+sudo apt-get install touchpad-indicator
+
+# some basics 
+emacs
+```
